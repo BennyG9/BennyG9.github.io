@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Benjamin Goldstein</title>
+  <meta name="description" content="Robotics, embedded systems, and circuit projects by Benjamin Goldstein.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Benjamin Goldstein</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="experience.html">Experience</a>
+      <a href="media/resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <h1>Projects</h1>
+    <p>Select a project below to see photos, a summary, and links.</p>
+  </div>
+
+  <div data-gallery>
+
+    <!-- =====================================================================
+         COPY-PASTE TEMPLATE
+         This <template> block is invisible on the page. To add a project:
+           1. Copy everything between the two "COPY FROM / COPY TO" lines.
+           2. Paste it inside <div class="entries"> below (newest first is nice).
+           3. Change the id, title, dates, text, images, and links.
+         Rules:
+           - id must be unique, lowercase, no spaces (becomes projects.html#your-id)
+           - the FIRST image in .media becomes the thumbnail
+           - 2+ items in .media become a slider
+           - wrap an image in <a class="play" ...> to link it to a demo video
+           - no images? delete the whole <div class="media"> block
+           - no GitHub/video link? delete that <a class="btn"> line
+         ===================================================================== -->
+    <template id="entry-template">
+      <!-- COPY FROM HERE -->
+      <article class="entry" id="your-unique-id">
+        <div class="media">
+          <a class="play" href="https://youtu.be/VIDEO_ID" target="_blank" rel="noopener"><img src="media/your-image.jpg" alt="Describe the image"></a>
+          <img src="media/second-image.jpg" alt="Describe the image">
+        </div>
+        <div class="info">
+          <header>
+            <h2>Project title</h2>
+            <p class="meta">Mon YYYY – Mon YYYY</p>
+          </header>
+          <div class="body">
+            <p>One short paragraph about what you built, how, and the result.</p>
+            <p class="links">
+              <a class="btn" href="https://youtu.be/VIDEO_ID" target="_blank" rel="noopener">Watch demo</a>
+              <a class="btn" href="https://github.com/BennyG9/your-repo" target="_blank" rel="noopener">Documentation on GitHub</a>
+            </p>
+          </div>
+        </div>
+      </article>
+      <!-- COPY TO HERE -->
+    </template>
+
+    <div class="entries">
+
+      <article class="entry" id="robotic-arm">
+        <div class="media">
+          <a class="play" href="https://youtu.be/QVaRYJWts_0" target="_blank" rel="noopener"><img src="media/3DOF_Arm_Zoomed.jpeg" alt="3-DOF STM32 robotic arm"></a>
+        </div>
+        <div class="info">
+          <header>
+            <h2>Robotic Arm</h2>
+            <p class="meta">May 2026 – Present</p>
+          </header>
+          <div class="body">
+            <p>STM32-based robotic arm project focused on embedded control systems and robotic system design. Current progress includes 3-DOF electromechanical design, embedded STM32 closed-loop PID control firmware, forward/inverse kinematics, custom Jetson Nano-STM32 communication protocol, and ROS2-based robot interface &amp; teleoperation.</p>
+            <p class="links">
+              <a class="btn" href="https://youtu.be/QVaRYJWts_0" target="_blank" rel="noopener">Watch demo</a>
+              <a class="btn" href="https://github.com/BennyG9/robot-arm" target="_blank" rel="noopener">Documentation on GitHub</a>
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article class="entry" id="trafficvision">
+        <div class="media">
+          <a href="https://github.com/BennyG9/traffic-vision" target="_blank" rel="noopener"><img src="media/jetson_deployment.png" alt="TrafficVision running on a Jetson Nano"></a>
+        </div>
+        <div class="info">
+          <header>
+            <h2>TrafficVision</h2>
+            <p class="meta">Nov 2026</p>
+          </header>
+          <div class="body">
+            <p>Embedded computer vision application using YOLO11 and OpenCV for roadway object detection, custom multi-object tracking, and direction-aware vehicle counting. Implemented IoU-based Hungarian assignment and bounding-box prediction for persistent object tracking, with deployment on NVIDIA Jetson Nano.</p>
+            <p class="links">
+              <a class="btn" href="https://github.com/BennyG9/traffic-vision" target="_blank" rel="noopener">Documentation on GitHub</a>
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article class="entry" id="connect-4-robot">
+        <div class="media">
+          <a class="play" href="https://youtu.be/5zUOwlzjZ54" target="_blank" rel="noopener"><img src="media/robot_demo.jpg" alt="Connect 4 playing robot"></a>
+        </div>
+        <div class="info">
+          <header>
+            <h2>Connect 4 Robot</h2>
+            <p class="meta">Sept 2025 – May 2026</p>
+          </header>
+          <div class="body">
+            <p>Autonomous robot designed to play Connect 4 against a human opponent using piece sensing, minimax game AI, and electromechanical actuation.</p>
+            <p class="links">
+              <a class="btn" href="https://youtu.be/5zUOwlzjZ54" target="_blank" rel="noopener">Watch demo</a>
+              <a class="btn" href="https://github.com/BennyG9/connect4-robot" target="_blank" rel="noopener">Documentation on GitHub</a>
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article class="entry" id="side-scroller-game">
+        <div class="media">
+          <a class="play" href="https://youtu.be/gTj7uH4He_k" target="_blank" rel="noopener"><img src="media/ece2035_game.jpg" alt="Side-scroller game running on an ESP32"></a>
+        </div>
+        <div class="info">
+          <header>
+            <h2>Embedded Side-Scroller Game</h2>
+            <p class="meta">Apr 2026</p>
+          </header>
+          <div class="body">
+            <p>Real-time side-scroller video game on ESP32 in C with custom hash tables, dynamic memory management, and procedural map generation. GT ECE 2035 Final Project.</p>
+            <p class="links">
+              <a class="btn" href="https://youtu.be/gTj7uH4He_k" target="_blank" rel="noopener">Watch demo</a>
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article class="entry" id="am-radio-receiver">
+        <div class="media">
+          <a class="play" href="https://youtu.be/ojHJdK3EBfc" target="_blank" rel="noopener"><img src="media/radio_pic.jpg" alt="AM radio receiver circuit"></a>
+        </div>
+        <div class="info">
+          <header>
+            <h2>AM Radio Receiver</h2>
+            <p class="meta">Mar 2026 – Apr 2026</p>
+          </header>
+          <div class="body">
+            <p>AM Radio Receiver designed with tunable LC resonant circuit, envelope detection, and analog audio amplification. GT ECE 1100 Discovery Project.</p>
+            <p class="links">
+              <a class="btn" href="https://youtu.be/ojHJdK3EBfc" target="_blank" rel="noopener">Watch demo</a>
+              <a class="btn" href="https://github.com/BennyG9/AM-radio-receiver" target="_blank" rel="noopener">Documentation on GitHub</a>
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article class="entry" id="rubiks-cube-robot">
+        <div class="media">
+          <a class="play" href="https://youtu.be/XqYwc7vNhos" target="_blank" rel="noopener"><img src="media/demo-thumbnail.jpg" alt="Rubik's Cube solving robot"></a>
+        </div>
+        <div class="info">
+          <header>
+            <h2>Rubik’s Cube Solving Robot</h2>
+            <p class="meta">Aug 2024 – Aug 2025</p>
+          </header>
+          <div class="body">
+            <p>Autonomous Rubik's Cube solving robot which uses camera-based color recognition, heuristic DFS solving algorithm, and stepper motor actuation.</p>
+            <p class="links">
+              <a class="btn" href="https://youtu.be/XqYwc7vNhos" target="_blank" rel="noopener">Watch demo</a>
+              <a class="btn" href="https://github.com/bennyg9/rubiks-cube-solving-robot" target="_blank" rel="noopener">Documentation on GitHub</a>
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article class="entry" id="tesla-coil">
+        <div class="media">
+          <a class="play" href="https://youtu.be/xIzvJMs-rT0" target="_blank" rel="noopener"><img src="media/tesla-thumbnail.jpg" alt="Mini Tesla coil producing a plasma arc"></a>
+        </div>
+        <div class="info">
+          <header>
+            <h2>Tesla Coil</h2>
+            <p class="meta">Nov 2024</p>
+          </header>
+          <div class="body">
+            <p>Mini spark-gap Tesla coil which uses a flyback transformer circuit and custom capacitor bank to generate 1-1.5 cm plasma arcs. The unit runs at about 9W using 2 lithium ion batteries.</p>
+            <p class="links">
+              <a class="btn" href="https://youtu.be/xIzvJMs-rT0" target="_blank" rel="noopener">Watch demo</a>
+            </p>
+          </div>
+        </div>
+      </article>
+
+    </div><!-- /.entries -->
+
+    <nav class="thumbs" aria-label="All projects"></nav>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Benjamin Goldstein</span>
+    <nav aria-label="Contact">
+      <a href="https://github.com/bennyg9" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/benjamin-goldstein-b595a1381" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:bennygoldstein99@gmail.com">Email</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="gallery.js"></script>
+</body>
+</html>

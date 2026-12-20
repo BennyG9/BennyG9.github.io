@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Experience | Benjamin Goldstein</title>
+  <meta name="description" content="Experience of Benjamin Goldstein, Electrical Engineering student at Georgia Tech.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">Benjamin Goldstein</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="projects.html">Projects</a>
+      <a href="experience.html" aria-current="page">Experience</a>
+      <a href="media/resume.pdf" target="_blank" rel="noopener">Resume</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <h1>Experience</h1>
+    <p>Select an experience below to see photos and details.</p>
+  </div>
+
+  <div data-gallery>
+
+    <!-- =====================================================================
+         COPY-PASTE TEMPLATE
+         This <template> block is invisible on the page. To add an experience:
+           1. Copy everything between the two "COPY FROM / COPY TO" lines.
+           2. Paste it inside <div class="entries"> below (newest first is nice).
+           3. Change the id, title, role/dates, text, images, and links.
+         Rules:
+           - id must be unique, lowercase, no spaces (becomes experience.html#your-id)
+           - the FIRST image in .media becomes the thumbnail (no images = a letter tile)
+           - 2+ items in .media become a slider
+           - no images? delete the whole <div class="media"> block
+           - no link? delete that <a class="btn"> line (or the whole <p class="links">)
+         ===================================================================== -->
+    <template id="entry-template">
+      <!-- COPY FROM HERE -->
+      <article class="entry" id="your-unique-id">
+        <div class="media">
+          <img src="media/photo-1.jpg" alt="Describe the photo">
+          <img src="media/photo-2.jpg" alt="Describe the photo">
+          <img src="media/photo-3.jpg" alt="Describe the photo">
+        </div>
+        <div class="info">
+          <header>
+            <h2>Organization or program name</h2>
+            <p class="meta">Your role · Mon YYYY – Mon YYYY</p>
+          </header>
+          <div class="body">
+            <p>Two or three sentences: what it was, what you did, and what you learned or built.</p>
+            <p class="links">
+              <a class="btn" href="https://example.com" target="_blank" rel="noopener">Learn more</a>
+            </p>
+          </div>
+        </div>
+      </article>
+      <!-- COPY TO HERE -->
+    </template>
+
+    <div class="entries">
+
+      <!-- EDIT: replace the placeholder text, add dates, and add photos (see template above) -->
+      <article class="entry" id="autobots">
+        <div class="info">
+          <header>
+            <h2>Autobots</h2>
+            <p class="meta">Add your role · Add dates</p>
+          </header>
+          <div class="body">
+            <p>Write two or three sentences here: what the class is, what you built, and what you learned. To add photos, copy the <code>&lt;div class="media"&gt;</code> block from the template at the top of this file.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- EDIT: replace the placeholder text, add dates, and add photos (see template above) -->
+      <article class="entry" id="yjsp">
+        <div class="info">
+          <header>
+            <h2>YJSP</h2>
+            <p class="meta">Add your role · Add dates</p>
+          </header>
+          <div class="body">
+            <p>Write two or three sentences here: what the program is, what you did, and what you learned. To add photos, copy the <code>&lt;div class="media"&gt;</code> block from the template at the top of this file.</p>
+          </div>
+        </div>
+      </article>
+
+    </div><!-- /.entries -->
+
+    <nav class="thumbs" aria-label="All experience"></nav>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Benjamin Goldstein</span>
+    <nav aria-label="Contact">
+      <a href="https://github.com/bennyg9" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/benjamin-goldstein-b595a1381" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:bennygoldstein99@gmail.com">Email</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="gallery.js"></script>
+</body>
+</html>
