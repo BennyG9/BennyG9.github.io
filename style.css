@@ -59,8 +59,8 @@ a { color: var(--accent); }
 .btn-primary:hover { background: var(--accent-dark); }
 
 /* ---------- Home: hero ---------- */
-.hero { display: grid; grid-template-columns: auto 1fr; gap: 2.5rem; align-items: center; padding: 3.5rem 0 3rem; }
-.hero img { width: 9.5rem; height: 9.5rem; border-radius: var(--radius); object-fit: cover; }
+.hero { display: grid; grid-template-columns: 9.5rem 1fr; gap: 2.5rem; align-items: start; padding: 3.5rem 0 3rem; }
+.hero img { width: 9.5rem; height: 9.5rem; border-radius: var(--radius); object-fit: cover; margin-top: .35rem; }
 .hero h1 {
   font-family: var(--font-head); font-weight: 700; letter-spacing: -.02em;
   font-size: clamp(2.4rem, 5.5vw, 3.75rem); line-height: 1.05; margin: 0 0 .3rem;
@@ -72,7 +72,7 @@ a { color: var(--accent); }
 /* ---------- Home: resume-style sections ---------- */
 .resume { border-top: 1px solid var(--line); }
 .r-section {
-  display: grid; grid-template-columns: 11rem 1fr; gap: 1rem 2.5rem;
+  display: grid; grid-template-columns: 9.5rem 1fr; gap: 1rem 2.5rem;
   padding: 2rem 0; border-bottom: 1px solid var(--line);
 }
 .r-section h2 { font-family: var(--font-head); font-size: 1.35rem; line-height: 1.2; margin: 0; }
